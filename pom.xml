@@ -6,7 +6,7 @@
 
     <groupId>com.thx</groupId>
     <artifactId>hxtool</artifactId>
-    <version>0.0.1</version>
+    <version>master-SNAPSHOT</version>
 
     <description>一个简单工具库</description>
     <url>https://gitee.com/tang-haixin/hxtool</url>
